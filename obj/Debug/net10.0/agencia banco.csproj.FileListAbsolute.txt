@@ -1,0 +1,14 @@
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\bin\Debug\net10.0\agencia banco.exe
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\bin\Debug\net10.0\agencia banco.deps.json
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\bin\Debug\net10.0\agencia banco.runtimeconfig.json
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\bin\Debug\net10.0\agencia banco.dll
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\bin\Debug\net10.0\agencia banco.pdb
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\agencia banco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\agencia banco.AssemblyInfoInputs.cache
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\agencia banco.AssemblyInfo.cs
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\agencia banco.csproj.CoreCompileInputs.cache
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\agencia banco.dll
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\refint\agencia banco.dll
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\agencia banco.pdb
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\agencia banco.genruntimeconfig.cache
+C:\Users\LeandroAlvesdeAbreu\Documents\agencia banco\obj\Debug\net10.0\ref\agencia banco.dll
